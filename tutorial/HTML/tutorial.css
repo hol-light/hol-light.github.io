@@ -328,3 +328,15 @@ a.holref:hover { text-decoration: underline; }
 @media (prefers-color-scheme: dark) {
   a.holref, a.holref:visited { color: #61afef; }
 }
+
+/* Stop phone browsers from enlarging some code blocks and not others.
+   iOS Safari's text autosizing and Chrome's font boosting scale up text in
+   blocks they judge too small to read, and a verbatim block whose long line
+   overflows the screen gets boosted while a short one next to it does not,
+   so neighbouring sessions came out in different sizes.  The page sets
+   width=device-width already, so the base sizes are right as they are. */
+html {
+  -webkit-text-size-adjust: 100%;
+  -moz-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
