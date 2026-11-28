@@ -319,3 +319,12 @@ img {
    is the usual trick to stop browsers shrinking monospace text. */
 [class^="pcrr7t"], [class*=" pcrr7t"] { font-family: monospace,monospace; }
 [class^="ptmr7t"], [class*=" ptmr7t"] { font-family: serif; }
+
+/* Links from HOL Light names in the prose to the reference manual, added by
+   link-reference.py.  There are a few hundred of them, so no underline until
+   hovered, and no visited color, which would leave the code a patchwork. */
+a.holref, a.holref:visited { text-decoration: none; color: #0645ad; }
+a.holref:hover { text-decoration: underline; }
+@media (prefers-color-scheme: dark) {
+  a.holref, a.holref:visited { color: #61afef; }
+}
